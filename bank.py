@@ -11,12 +11,12 @@ while True:
         print("Your Balance is:",current_balance)
         print("Thank you") 
     elif a==2:
-        amount=int(input("enter amount to deposit:"))
+        amount=int(input("Enter amount to deposit:"))
         current_balance = current_balance+amount
         print("Updated Balance is:",current_balance)
         print("Thank you") 
     elif a==3:
-        amount=int(input("enter amount to withdraw:"))
+        amount=int(input("Enter amount to withdraw:"))
         current_balance = current_balance-amount
         if amount<=current_balance:
             print("Remaining Balance is:",current_balance)
